@@ -19,6 +19,6 @@ I'm currently diving into JavaScript, Python, building interactive projects, and
 ### 🧰 Tech Stack
 
 **Languages & Tools:**  
-HTML · CSS · JavaScript · Git · GitHub · VS Code · Leaflet.js · Firebase · Responsive Design
+HTML · CSS · JavaScript · Python · GitHub · VS Code · Leaflet.js · Firebase · Responsive Design
 
 
