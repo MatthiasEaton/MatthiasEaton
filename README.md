@@ -2,8 +2,8 @@
 
 ### About Me
 
-Hi, I'm Matthias — a passionate self-taught developer focused on front-end web development.  
-I'm currently diving into JavaScript, Python, building interactive projects, and earning certifications on freeCodeCamp.
+Hi, I'm Matthias — an aspiring Mechanical Engineer focused on Python, computational problem-solving, and engineering applications. Building on foundational experience in front-end web development.  
+I'm currently diving into Python, building interactive projects, and earning certifications on freeCodeCamp.
 
 
 ---
